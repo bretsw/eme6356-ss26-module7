@@ -513,8 +513,6 @@ class: inverse, center, middle
 
 # `r fa("fas fa-calendar-day", fill = "#fff")` Semester schedule
 
-# `r fa("fas fa-calendar-day", fill = "#fff")` Semester schedule
-
 ```{r, out.width = "200px", echo = FALSE, fig.align = "center"}
 include_graphics("img/across-time.jpg")
 ```
